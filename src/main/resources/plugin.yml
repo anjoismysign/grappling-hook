@@ -1,5 +1,4 @@
 name: grappling-hook
-version: '${version}'
-
+version: ${version}
 main: io.github.anjoismysign.grapplingHook.GrapplingHook
-api-version: '1.21'
+api-version: 1.21
